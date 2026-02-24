@@ -50,7 +50,7 @@ export default function TabQuiz({ quizState, onStart, onDone }) {
           <div style={{ fontSize:'clamp(56px,12vw,80px)',fontWeight:800,color:'var(--o100)',lineHeight:1 }}>{quizState.earnedXp || earnedXp}</div>
           <div style={{ fontSize:16,color:'var(--flint)',fontWeight:600,marginTop:4,marginBottom:20 }}>XP Earned!</div>
           <div style={{ display:'flex',gap:16,justifyContent:'center',flexWrap:'wrap',marginBottom:28 }}>
-            <div style={{ background:'var(--cream)',borderRadius:var(--rsm||14),padding:'12px 20px',border:'1.5px solid var(--border)' }}>
+            <div style={{ background:'var(--cream)',borderRadius:'var(--rsm)',padding:'12px 20px',border:'1.5px solid var(--border)' }}>
               <div style={{ fontSize:22,marginBottom:4 }}>✅</div>
               <div style={{ fontWeight:800,color:'var(--asphalt)',fontSize:20 }}>{quizState.score ?? score}/{QUIZ_QUESTIONS.length}</div>
               <div style={{ fontSize:11,color:'var(--hurricane)',fontWeight:700 }}>CORRECT</div>
