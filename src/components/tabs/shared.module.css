@@ -1,0 +1,20 @@
+.card { background:white;border-radius:var(--r);border:1.5px solid var(--border);overflow:hidden;box-shadow:var(--shm); }
+.banner { border-radius:var(--rsm);padding:12px 16px;margin-bottom:14px;display:flex;align-items:flex-start;gap:12px; }
+.bannerIcon { font-size:22px;flex-shrink:0;margin-top:1px; }
+.bannerTitle { font-size:13px;font-weight:800;color:var(--asphalt);margin-bottom:3px; }
+.bannerText  { font-size:12px;color:var(--flint);font-weight:500;line-height:1.6; }
+.bannerOrange { background:var(--o20);border:1.5px solid var(--o40); }
+.bannerCyan   { background:#E5F9F9;border:1.5px solid rgba(53,195,195,.3); }
+.bannerPurple { background:#EDE5FF;border:1.5px solid rgba(136,80,240,.22); }
+.bannerGreen  { background:#E5FDE5;border:1.5px solid rgba(53,210,52,.28); }
+.bannerGold   { background:rgba(244,208,106,.18);border:1.5px solid rgba(244,208,106,.5); }
+.secHdr { padding:clamp(14px,2.5vw,20px) clamp(18px,3vw,26px);display:flex;align-items:center;justify-content:space-between;gap:12px; }
+.shLeft { display:flex;align-items:center;gap:clamp(10px,2vw,14px); }
+.shIcon { font-size:clamp(26px,4vw,34px);line-height:1;flex-shrink:0; }
+.shTitle { font-size:clamp(16px,2.3vw,21px);font-weight:700;color:white; }
+.shSub   { font-size:clamp(10px,1.3vw,12px);color:rgba(255,255,255,.78);margin-top:2px;font-weight:500; }
+.shBadge { background:rgba(255,255,255,.22);color:white;border-radius:100px;padding:5px clamp(10px,1.5vw,16px);font-size:clamp(11px,1.3vw,14px);font-weight:700;flex-shrink:0;border:1px solid rgba(255,255,255,.25); }
+.hdrCyan   { background:var(--cyan); }
+.hdrPurple { background:var(--purple); }
+.hdrGreen  { background:linear-gradient(135deg,var(--green),#28B027); }
+.hdrGold   { background:linear-gradient(135deg,var(--maize),#D48F0A); }

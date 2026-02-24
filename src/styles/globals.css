@@ -1,0 +1,63 @@
+/* ═══════════════════════════════════════
+   DESIGN TOKENS
+═══════════════════════════════════════ */
+:root {
+  --o100: #FF7336;
+  --o80:  #FF8B5A;
+  --o60:  #FFAE84;
+  --o40:  #FFC9A8;
+  --o20:  #FFE5D5;
+  --cyan:    #35C3C3;
+  --purple:  #8850F0;
+  --green:   #35D234;
+  --blue:    #4C4AF5;
+  --marina:  #F4E8D3;
+  --maize:   #F4D06A;
+  --graphite:#2A2020;
+  --asphalt: #360C0C;
+  --flint:   #856B6B;
+  --hurricane:#817271;
+  --cream:   #FFFBF5;
+  --white:   #FFFFFF;
+  --border:  #EDE8E0;
+  --sh:  0 4px 20px rgba(255,115,54,.12);
+  --shm: 0 8px 32px rgba(255,115,54,.16);
+  --shl: 0 16px 48px rgba(255,115,54,.20);
+  --rxs: 8px;
+  --rsm: 14px;
+  --r:   22px;
+  --rlg: 32px;
+}
+
+*,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family: 'Short Stack', cursive;
+  background: var(--cream);
+  color: var(--asphalt);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+button { font-family: 'Short Stack', cursive; cursor: pointer; border: none; }
+a { text-decoration: none; }
+
+/* ── Animations ── */
+@keyframes fadeDown  { from{opacity:0;transform:translateY(-16px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeUp    { from{opacity:0;transform:translateY(20px)}  to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn    { from{opacity:0} to{opacity:1} }
+@keyframes authPop   { from{opacity:0;transform:scale(.88) translateY(24px)} to{opacity:1;transform:scale(1) translateY(0)} }
+@keyframes spin      { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes owlBob    { 0%,100%{transform:translateY(0) rotate(-1deg)} 50%{transform:translateY(-12px) rotate(1deg)} }
+@keyframes flickFlame{ 0%,100%{transform:scale(1) rotate(-3deg)} 50%{transform:scale(1.18) rotate(3deg)} }
+@keyframes coinFlip  { 0%,45%,100%{transform:scaleX(1)} 50%{transform:scaleX(.05)} 55%{transform:scaleX(1)} }
+@keyframes bubblePop { from{opacity:0;transform:scale(.5)} to{opacity:1;transform:scale(1)} }
+@keyframes cdPop     { from{opacity:0;transform:scale(2)} to{opacity:1;transform:scale(1)} }
+@keyframes chPulse   { 0%,100%{box-shadow:0 0 0 0 rgba(53,195,195,.4)} 50%{box-shadow:0 0 0 10px rgba(53,195,195,0)} }
+@keyframes voicePulse{ 0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.4)} 50%{box-shadow:0 0 0 10px rgba(255,255,255,0)} }
+@keyframes flipHint  { 0%,100%{transform:rotateY(0)} 50%{transform:rotateY(20deg)} }
+@keyframes starFall  { to{transform:translateY(100vh) rotate(720deg);opacity:0} }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--o40); border-radius: 99px; }

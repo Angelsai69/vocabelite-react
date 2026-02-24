@@ -1,0 +1,48 @@
+.body { padding:clamp(16px,3vw,22px); }
+.progRow { display:flex;align-items:center;justify-content:space-between;margin-bottom:14px; }
+.progLbl { font-size:11px;font-weight:700;color:var(--hurricane); }
+.progBar { flex:1;height:7px;background:var(--border);border-radius:100px;overflow:hidden;margin:0 10px; }
+.progFill{ height:100%;background:var(--cyan);border-radius:100px;transition:width .5s ease; }
+.progNum { font-size:12px;font-weight:700;color:var(--cyan); }
+
+/* 3D flip */
+.scene { perspective:1000px;height:clamp(220px,35vw,300px);margin-bottom:16px;cursor:pointer; }
+.cardInner { width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.4,0,.2,1); }
+.flipped .cardInner { transform:rotateY(180deg); }
+.front,.back { position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--rsm);overflow:hidden;display:flex;flex-direction:column; }
+.back { transform:rotateY(180deg); }
+
+.front { background:linear-gradient(150deg,var(--cyan),#28A0A0); }
+.frontTop { display:flex;align-items:center;justify-content:space-between;padding:12px 16px; }
+.pos { background:rgba(255,255,255,.2);color:white;border-radius:100px;padding:3px 12px;font-size:11px;font-weight:700; }
+.voiceBtn { background:rgba(255,255,255,.2);border:none;color:white;width:36px;height:36px;border-radius:50%;font-size:16px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s; }
+.voiceBtn:hover,.voicePulsing { animation:voicePulse 1s ease-in-out infinite;background:rgba(255,255,255,.35); }
+.frontBody { flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 24px 24px; }
+.word { font-size:clamp(30px,6vw,50px);font-weight:800;color:white;line-height:1;margin-bottom:12px; }
+.def  { font-size:clamp(13px,1.7vw,16px);color:rgba(255,255,255,.9);line-height:1.75;font-weight:500;text-align:center;margin-bottom:14px; }
+.hint { text-align:center;font-size:11px;color:rgba(255,255,255,.7);font-weight:600;margin-top:auto; }
+
+.back { background:white; }
+.backHdr { background:rgba(53,195,195,.9);padding:13px 18px;display:flex;align-items:center;justify-content:space-between; }
+.backHdr span { font-size:15px;font-weight:700;color:white; }
+.backBtn { background:rgba(255,255,255,.2);border:none;color:white;border-radius:8px;padding:4px 12px;font-size:11px;font-weight:700;cursor:pointer; }
+.examples { flex:1;padding:clamp(14px,2.5vw,18px);overflow-y:auto; }
+.example { background:white;border-radius:var(--rsm);padding:clamp(11px,2vw,15px);margin-bottom:9px;border-left:4px solid var(--cyan);box-shadow:var(--sh); }
+.exNum  { font-size:10px;font-weight:800;color:var(--cyan);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px; }
+.exText { font-size:clamp(13px,1.6vw,15px);line-height:1.7;color:var(--asphalt);font-weight:500; }
+
+/* nav */
+.nav { display:flex;align-items:center;justify-content:space-between; }
+.navBtn { background:white;border:2px solid var(--border);border-radius:100px;width:clamp(38px,5vw,46px);height:clamp(38px,5vw,46px);font-size:17px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;box-shadow:var(--sh); }
+.navBtn:hover:not(:disabled) { border-color:var(--cyan);transform:scale(1.1); }
+.navBtn:disabled { opacity:.4;cursor:not-allowed; }
+.dots { display:flex;gap:5px; }
+.dot { width:8px;height:8px;border-radius:50%;background:var(--border);transition:all .3s; }
+.dotActive { background:var(--cyan);width:24px;border-radius:4px; }
+.dotKnown  { background:var(--green); }
+
+.actions { display:flex;gap:10px;margin-top:clamp(10px,2vw,14px); }
+.skipBtn { flex:1;background:white;border:2px solid var(--border);border-radius:var(--rsm);padding:11px;font-size:14px;font-weight:700;color:var(--hurricane);transition:all .2s; }
+.skipBtn:hover { border-color:var(--hurricane); }
+.gotBtn  { flex:2;background:var(--green);border:none;border-radius:var(--rsm);padding:11px;font-size:14px;font-weight:700;color:white;transition:all .2s;box-shadow:0 4px 12px rgba(53,210,52,.3); }
+.gotBtn:hover  { transform:scale(1.02);box-shadow:0 6px 18px rgba(53,210,52,.4); }

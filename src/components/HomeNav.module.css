@@ -1,0 +1,39 @@
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 300;
+  background: var(--o100); height: clamp(52px,7vw,64px);
+  display: flex; align-items: center;
+  padding: 0 clamp(16px,4vw,40px);
+  box-shadow: 0 2px 16px rgba(255,115,54,.35);
+}
+.logo {
+  font-family: 'Short Stack',cursive; font-size: clamp(18px,3vw,24px);
+  font-weight: 800; color: white; display: flex; align-items: center;
+  gap: 8px; text-shadow: 0 1px 4px rgba(0,0,0,.15);
+}
+.center {
+  flex: 1; display: flex; justify-content: center;
+  gap: clamp(16px,3vw,36px);
+}
+.center a {
+  color: rgba(255,255,255,.85); font-size: clamp(12px,1.5vw,14px);
+  font-weight: 700; text-decoration: none; font-family: 'Short Stack',cursive;
+  transition: color .2s; white-space: nowrap;
+}
+.center a:hover { color: white; }
+.actions { display: flex; gap: 8px; align-items: center; }
+.ghost {
+  background: rgba(255,255,255,.25); color: white;
+  border: 1.5px solid rgba(255,255,255,.45); border-radius: 100px;
+  padding: 7px clamp(12px,2vw,20px); font-size: clamp(11px,1.3vw,13px);
+  font-weight: 700; transition: all .2s;
+}
+.ghost:hover { background: rgba(255,255,255,.35); }
+.solid {
+  background: white; color: var(--o100); border-radius: 100px;
+  padding: 7px clamp(12px,2vw,20px); font-size: clamp(11px,1.3vw,13px);
+  font-weight: 800; transition: all .2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,.12);
+}
+.solid:hover { transform: scale(1.04); }
+@media(max-width:960px) { .center { display:none; } }
+@media(max-width:640px) { .ghost { display:none; } }

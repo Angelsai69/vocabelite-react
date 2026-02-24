@@ -1,0 +1,11 @@
+.page { min-height:100vh; padding-top:clamp(56px,8vw,68px); padding-bottom:clamp(60px,8vw,72px); background:var(--cream); }
+.wrap { max-width:min(960px,100%); margin:0 auto; padding:clamp(28px,5vw,52px) clamp(16px,4vw,40px) 20px; }
+.sessionLabel { font-size:clamp(10px,1.2vw,12px);font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--o100);margin-bottom:8px; }
+.sessionTitle { font-size:clamp(22px,3.5vw,32px);font-weight:800;color:var(--asphalt);margin-bottom:4px; }
+.sessionSub   { font-size:clamp(12px,1.5vw,14px);color:var(--hurricane);font-weight:500;margin-bottom:20px; }
+.tabs { display:flex;gap:4px;background:white;padding:6px;border-radius:var(--rsm);border:1.5px solid var(--border);margin-bottom:20px;overflow-x:auto;scrollbar-width:none; }
+.tabs::-webkit-scrollbar { display:none; }
+.tabBtn { flex:1;min-width:90px;background:transparent;border:none;border-radius:var(--rxs);color:var(--hurricane);padding:9px 6px;font-size:clamp(10px,1.3vw,13px);font-weight:700;cursor:pointer;transition:all .2s;text-align:center;white-space:nowrap; }
+.tabActive { background:var(--o100) !important;color:white !important;box-shadow:0 4px 12px rgba(255,115,54,.3); }
+.tabBtn:hover:not(.tabActive) { background:var(--o20);color:var(--o100); }
+.content { animation:fadeUp .3s ease; }

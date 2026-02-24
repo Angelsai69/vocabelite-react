@@ -1,0 +1,43 @@
+.header { background:linear-gradient(135deg,#4C4AF5,#7B6CF5);padding:clamp(20px,4vw,32px) clamp(18px,3vw,28px);display:flex;align-items:center;justify-content:space-between;gap:16px; }
+.left { display:flex;align-items:center;gap:14px; }
+.avatar { width:clamp(48px,8vw,64px);height:clamp(48px,8vw,64px);border-radius:50%;background:var(--maize);display:flex;align-items:center;justify-content:center;font-size:clamp(24px,4vw,32px);border:3px solid rgba(255,255,255,.5);flex-shrink:0; }
+.name  { font-size:clamp(18px,3vw,22px);font-weight:800;color:white; }
+.grade { font-size:clamp(11px,1.5vw,13px);color:rgba(255,255,255,.75);font-weight:600;margin-top:2px; }
+.xpVal { font-size:clamp(20px,3.5vw,28px);font-weight:800;color:var(--maize);text-align:right; }
+.xpLbl { font-size:11px;color:rgba(255,255,255,.7);font-weight:700;text-align:right; }
+.xpTrack { background:rgba(255,255,255,.3);border-radius:100px;height:10px;overflow:hidden;margin-top:10px;width:clamp(80px,15vw,140px); }
+.xpFill  { height:100%;border-radius:100px;background:var(--maize);transition:width 1s ease; }
+.stats { display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border); }
+.stat { background:white;padding:clamp(14px,2.5vw,20px) clamp(10px,2vw,16px);text-align:center; }
+.statIcon { font-size:clamp(22px,3.5vw,30px);display:block;margin-bottom:6px; }
+.statVal  { font-size:clamp(20px,3vw,28px);font-weight:800;color:var(--asphalt);line-height:1; }
+.statLbl  { font-size:clamp(9px,1.1vw,11px);color:var(--hurricane);font-weight:700;margin-top:3px;text-transform:uppercase;letter-spacing:.5px; }
+.section  { padding:clamp(16px,3vw,22px) clamp(18px,3vw,28px) 0; }
+.sectionLast { padding-bottom:clamp(20px,4vw,32px); }
+.sectionTitle { font-size:clamp(15px,2vw,18px);font-weight:700;color:var(--asphalt);margin-bottom:12px;display:flex;align-items:center;gap:8px; }
+.badge { font-size:11px;background:var(--o20);color:var(--o100);border-radius:100px;padding:2px 10px;font-weight:700; }
+.calRow { display:flex;gap:4px;flex-wrap:wrap; }
+.calDay { width:clamp(22px,3.5vw,30px);height:clamp(22px,3.5vw,30px);border-radius:6px;display:flex;align-items:center;justify-content:center; }
+.sd_done  { background:var(--o100); }
+.sd_today { background:var(--maize);box-shadow:0 0 0 2px var(--o100); }
+.sd_miss  { background:var(--border); }
+.wordList { display:flex;flex-wrap:wrap;gap:8px;padding-bottom:4px;margin-bottom:4px; }
+.pill { display:flex;align-items:center;gap:6px;border-radius:100px;padding:6px 14px;font-size:clamp(12px,1.5vw,14px);font-weight:700;cursor:pointer;transition:all .2s;border:1.5px solid transparent; }
+.pillKnown { background:#E5FDE5;color:#228B22;border-color:rgba(53,210,52,.3); }
+.pillKnown:hover { transform:scale(1.04); }
+.pillWeak  { background:#FFECE5;color:#C04010;border-color:rgba(224,90,32,.25); }
+.pillWeak:hover  { transform:scale(1.04); }
+.dot  { width:8px;height:8px;border-radius:50%;flex-shrink:0; }
+.dotK { background:#35D234; }
+.dotW { background:#E05A20; }
+.chRow { display:flex;align-items:center;gap:12px;background:var(--cream);border-radius:var(--rsm);padding:12px 16px;border:1.5px solid var(--border);margin-bottom:10px; }
+.chBadge { font-size:11px;font-weight:800;border-radius:100px;padding:3px 12px;flex-shrink:0; }
+.cb_done   { background:#E5FDE5;color:#228B22; }
+.cb_active { background:var(--o20);color:var(--o100); }
+.cb_locked { background:var(--border);color:var(--hurricane); }
+.achGrid { display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(80px,12vw,100px),1fr));gap:10px; }
+.ach { background:white;border:1.5px solid var(--border);border-radius:var(--rsm);padding:12px 8px;text-align:center;transition:all .2s;filter:grayscale(1);opacity:.45; }
+.achEarned { border-color:var(--maize);background:rgba(244,208,106,.08);filter:none;opacity:1; }
+.achEarned:hover { transform:translateY(-3px);box-shadow:var(--shm); }
+.achIcon { font-size:clamp(24px,4vw,32px);display:block;margin-bottom:6px; }
+.achName { font-size:clamp(9px,1.1vw,11px);font-weight:700;color:var(--asphalt);line-height:1.3; }
